@@ -1,0 +1,9 @@
+{
+  "name": "personalsite-static-admin",
+  "private": true,
+  "scripts": {
+    "site": "python3 server/site_server.py",
+    "admin": "python3 server/local_admin_server.py",
+    "local": "python3 server/run_local_pair.py"
+  }
+}

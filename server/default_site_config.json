@@ -1,0 +1,357 @@
+{
+  "profile": {
+    "name": "Your Name",
+    "handle": "@yourname",
+    "role": "Student | Builder",
+    "email": "your-email@example.com",
+    "department": "",
+    "institution": "",
+    "avatar": "",
+    "quote": "",
+    "links": [
+      [
+        "GitHub",
+        "https://github.com/yourname"
+      ],
+      [
+        "Telegram",
+        "https://t.me/yourname"
+      ]
+    ]
+  },
+  "nav": [
+    [
+      "Home",
+      "home"
+    ],
+    [
+      "Blog",
+      "blog"
+    ],
+    [
+      "Research",
+      "research"
+    ],
+    [
+      "Projects",
+      "projects"
+    ],
+    [
+      "Bio",
+      "bio"
+    ]
+  ],
+  "blog": {
+    "title": "Blog",
+    "intro": "Each week is a new thread where I share important updates, track progress in my research, and post a few notes from my life.",
+    "posts": [
+      {
+        "id": "post-launch-surface",
+        "slug": "launch-surface",
+        "pinned": true,
+        "kind": "launch note",
+        "author": "Your Name",
+        "handle": "@yourname",
+        "publishedAt": "2026-04-09T11:20:00",
+        "audience": "Public",
+        "title": "New publishing surface is live",
+        "excerpt": "The feed now accepts mixed content without changing the overall site structure.",
+        "stats": {
+          "comments": 12,
+          "reposts": 5,
+          "likes": 58,
+          "views": 412
+        },
+        "tags": [
+          "launch",
+          "feed",
+          "ui"
+        ],
+        "blocks": [
+          {
+            "type": "text",
+            "text": "This is the pinned sample post. Use it as a baseline for how announcements, product notes, or updates should look in the feed."
+          },
+          {
+            "type": "image",
+            "src": "data:image/svg+xml;charset=UTF-8,%0A%20%20%20%20%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221600%22%20height%3D%22900%22%20viewBox%3D%220%200%201600%20900%22%20fill%3D%22none%22%3E%0A%20%20%20%20%20%20%3Crect%20width%3D%221600%22%20height%3D%22900%22%20fill%3D%22%23f8f8f8%22%2F%3E%0A%20%20%20%20%20%20%3Crect%20x%3D%2256%22%20y%3D%2256%22%20width%3D%221488%22%20height%3D%22788%22%20rx%3D%2232%22%20fill%3D%22%23fcfcfc%22%20stroke%3D%22%23d8d8d8%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M56%20230H1544%22%20stroke%3D%22%23d8d8d8%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M56%20450H1544%22%20stroke%3D%22%23d8d8d8%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M56%20670H1544%22%20stroke%3D%22%23d8d8d8%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M400%2056V844%22%20stroke%3D%22%23d8d8d8%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M800%2056V844%22%20stroke%3D%22%23d8d8d8%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M1200%2056V844%22%20stroke%3D%22%23d8d8d8%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%2296%22%20y%3D%22154%22%20fill%3D%22%23111%22%20font-size%3D%2264%22%20font-family%3D%22Arial%2C%20Helvetica%2C%20sans-serif%22%20font-weight%3D%22700%22%3EFeed%20sample%3C%2Ftext%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%2296%22%20y%3D%22214%22%20fill%3D%22%23777%22%20font-size%3D%2228%22%20font-family%3D%22Arial%2C%20Helvetica%2C%20sans-serif%22%3EImage%20blocks%20are%20fully%20supported%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fsvg%3E%0A%20%20",
+            "alt": "Feed sample placeholder",
+            "caption": "Replace with a screenshot, render, or photography URL."
+          },
+          {
+            "type": "link",
+            "label": "Reference link",
+            "url": "https://example.com",
+            "note": "Links render as cards both in the feed preview and the full viewer."
+          }
+        ]
+      },
+      {
+        "id": "post-reading-stack",
+        "slug": "reading-stack",
+        "pinned": false,
+        "kind": "reading note",
+        "author": "Your Name",
+        "handle": "@yourname",
+        "publishedAt": "2026-04-08T09:42:00",
+        "audience": "Close friends",
+        "title": "Reading stack for April",
+        "excerpt": "One post can hold reading notes, mini reviews, references, and links without needing a separate template.",
+        "stats": {
+          "comments": 4,
+          "reposts": 1,
+          "likes": 16,
+          "views": 141
+        },
+        "tags": [
+          "books",
+          "research",
+          "writing"
+        ],
+        "blocks": [
+          {
+            "type": "heading",
+            "text": "What I am tracking"
+          },
+          {
+            "type": "list",
+            "items": [
+              "interface systems that still feel personal",
+              "article viewers that inherit context from the feed",
+              "publishing models that support mixed media without noise"
+            ]
+          },
+          {
+            "type": "text",
+            "text": "This content model is flexible enough for books, references, or even client-facing updates."
+          }
+        ]
+      },
+      {
+        "id": "post-visual-sample",
+        "slug": "visual-sample",
+        "pinned": false,
+        "kind": "visual",
+        "author": "Your Name",
+        "handle": "@yourname",
+        "publishedAt": "2026-04-06T17:25:00",
+        "audience": "Public",
+        "title": "Visual sample post",
+        "excerpt": "Image-heavy posts still keep the same rhythm as text notes.",
+        "stats": {
+          "comments": 7,
+          "reposts": 2,
+          "likes": 28,
+          "views": 206
+        },
+        "tags": [
+          "image",
+          "ui",
+          "sample"
+        ],
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Image support is built in, so the same feed can handle screenshots, mockups, diagrams, or documentation visuals."
+          },
+          {
+            "type": "image",
+            "src": "data:image/svg+xml;charset=UTF-8,%0A%20%20%20%20%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221600%22%20height%3D%22900%22%20viewBox%3D%220%200%201600%20900%22%20fill%3D%22none%22%3E%0A%20%20%20%20%20%20%3Crect%20width%3D%221600%22%20height%3D%22900%22%20fill%3D%22%23f8f8f8%22%2F%3E%0A%20%20%20%20%20%20%3Crect%20x%3D%2256%22%20y%3D%2256%22%20width%3D%221488%22%20height%3D%22788%22%20rx%3D%2232%22%20fill%3D%22%23fcfcfc%22%20stroke%3D%22%23d8d8d8%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M56%20230H1544%22%20stroke%3D%22%23d8d8d8%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M56%20450H1544%22%20stroke%3D%22%23d8d8d8%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M56%20670H1544%22%20stroke%3D%22%23d8d8d8%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M400%2056V844%22%20stroke%3D%22%23d8d8d8%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M800%2056V844%22%20stroke%3D%22%23d8d8d8%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M1200%2056V844%22%20stroke%3D%22%23d8d8d8%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%2296%22%20y%3D%22154%22%20fill%3D%22%23111%22%20font-size%3D%2264%22%20font-family%3D%22Arial%2C%20Helvetica%2C%20sans-serif%22%20font-weight%3D%22700%22%3EVisual%20sample%3C%2Ftext%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%2296%22%20y%3D%22214%22%20fill%3D%22%23777%22%20font-size%3D%2228%22%20font-family%3D%22Arial%2C%20Helvetica%2C%20sans-serif%22%3EOffline-friendly%20placeholder%20asset%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fsvg%3E%0A%20%20",
+            "alt": "Visual sample placeholder",
+            "caption": "Self-contained placeholder image so the archive works offline too."
+          }
+        ]
+      },
+      {
+        "id": "post-reference-drop",
+        "slug": "reference-drop",
+        "pinned": false,
+        "kind": "reference",
+        "author": "Your Name",
+        "handle": "@yourname",
+        "publishedAt": "2026-04-05T14:15:00",
+        "audience": "Public",
+        "title": "Reference drop",
+        "excerpt": "A short post that mainly exists to hold links, citations, and context.",
+        "stats": {
+          "comments": 3,
+          "reposts": 0,
+          "likes": 11,
+          "views": 98
+        },
+        "tags": [
+          "links",
+          "notes"
+        ],
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "A knowledge surface should be modular for the author and calm for the reader.",
+            "caption": "Draft note"
+          },
+          {
+            "type": "link",
+            "label": "External paper",
+            "url": "https://example.com/paper",
+            "note": "Use these cards for references, docs, or datasets."
+          }
+        ]
+      }
+    ]
+  },
+  "research": {
+    "title": "Publications",
+    "intro": "This section presents my research publications, linked to their full texts and, when available, accompanying materials. Additional information can be accessed by clicking on each publication.",
+    "bannerImage": "",
+    "threads": [
+      {
+        "id": "thread-interface-memory",
+        "slug": "interface-memory",
+        "type": "Journal article",
+        "title": "Interface memory: how a personal site can feel persistent without becoming rigid",
+        "authors": [
+          "Your Name",
+          "Collaborator Name"
+        ],
+        "venue": "Journal of Interface Systems",
+        "volume": "12",
+        "year": "2026",
+        "pages": "e1024",
+        "doi": "10.0000/interface.1024",
+        "summary": "A publication about identity surfaces, long-lived notes, modular feeds, and what should remain stable across the whole site.",
+        "abstract": "This paper examines how a personal website can preserve continuity without becoming rigid. We focus on the relationship between identity, navigation, and publishing systems, and propose a model in which long-form articles and lighter updates share a coherent academic presentation. The result is a framework for publication-oriented websites that remain stable under revision while still supporting growth.",
+        "updatedAt": "2026-04-09T10:05:00",
+        "tags": [
+          "interface",
+          "memory",
+          "systems"
+        ],
+        "cover": "data:image/svg+xml;charset=UTF-8,%0A%20%20%20%20%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221600%22%20height%3D%22900%22%20viewBox%3D%220%200%201600%20900%22%20fill%3D%22none%22%3E%0A%20%20%20%20%20%20%3Crect%20width%3D%221600%22%20height%3D%22900%22%20fill%3D%22%23f8f8f8%22%2F%3E%0A%20%20%20%20%20%20%3Crect%20x%3D%2256%22%20y%3D%2256%22%20width%3D%221488%22%20height%3D%22788%22%20rx%3D%2232%22%20fill%3D%22%23fcfcfc%22%20stroke%3D%22%23cfcfcf%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M56%20230H1544%22%20stroke%3D%22%23cfcfcf%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M56%20450H1544%22%20stroke%3D%22%23cfcfcf%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M56%20670H1544%22%20stroke%3D%22%23cfcfcf%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M400%2056V844%22%20stroke%3D%22%23cfcfcf%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M800%2056V844%22%20stroke%3D%22%23cfcfcf%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M1200%2056V844%22%20stroke%3D%22%23cfcfcf%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%2296%22%20y%3D%22154%22%20fill%3D%22%23111%22%20font-size%3D%2264%22%20font-family%3D%22Arial%2C%20Helvetica%2C%20sans-serif%22%20font-weight%3D%22700%22%3EInterface%20memory%3C%2Ftext%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%2296%22%20y%3D%22214%22%20fill%3D%22%23777%22%20font-size%3D%2228%22%20font-family%3D%22Arial%2C%20Helvetica%2C%20sans-serif%22%3EPublication%20thumbnail%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fsvg%3E%0A%20%20",
+        "pdfUrl": "https://example.com/interface-memory.pdf",
+        "dataUrl": "https://example.com/interface-memory-data",
+        "article": [
+          {
+            "type": "text",
+            "text": "The main question here is not how minimal a website looks. It is how identity, navigation, and publishing systems can coexist without freezing the whole site into a portfolio template."
+          },
+          {
+            "type": "heading",
+            "text": "Working assumptions"
+          },
+          {
+            "type": "list",
+            "items": [
+              "the left column should act as a persistent identity rail",
+              "publication entries should stay readable as standalone pages",
+              "the overall system should remain calm, strict, and legible"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "thread-social-readers",
+        "slug": "social-readers",
+        "type": "Journal article",
+        "title": "Social-style readers for long-form work",
+        "authors": [
+          "Your Name",
+          "Collaborator Name",
+          "Another Collaborator"
+        ],
+        "venue": "Digital Publishing Review",
+        "volume": "8",
+        "year": "2026",
+        "pages": "203-219",
+        "doi": "10.0000/dpr.203",
+        "summary": "Exploring how article viewers borrowed from social products can improve readability, discoverability, and modular editing.",
+        "abstract": "This article studies the transition from a publication index to a focused article page. Borrowing structural ideas from contemporary reading products, we test how typography, spacing, and metadata presentation affect readability and orientation. The findings suggest that restrained interaction patterns can improve long-form academic reading without weakening scholarly credibility.",
+        "updatedAt": "2026-04-07T13:30:00",
+        "tags": [
+          "reader",
+          "article",
+          "publishing"
+        ],
+        "cover": "data:image/svg+xml;charset=UTF-8,%0A%20%20%20%20%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221600%22%20height%3D%22900%22%20viewBox%3D%220%200%201600%20900%22%20fill%3D%22none%22%3E%0A%20%20%20%20%20%20%3Crect%20width%3D%221600%22%20height%3D%22900%22%20fill%3D%22%23f8f8f8%22%2F%3E%0A%20%20%20%20%20%20%3Crect%20x%3D%2256%22%20y%3D%2256%22%20width%3D%221488%22%20height%3D%22788%22%20rx%3D%2232%22%20fill%3D%22%23fcfcfc%22%20stroke%3D%22%23d8d1c7%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M56%20230H1544%22%20stroke%3D%22%23d8d1c7%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M56%20450H1544%22%20stroke%3D%22%23d8d1c7%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M56%20670H1544%22%20stroke%3D%22%23d8d1c7%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M400%2056V844%22%20stroke%3D%22%23d8d1c7%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M800%2056V844%22%20stroke%3D%22%23d8d1c7%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M1200%2056V844%22%20stroke%3D%22%23d8d1c7%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%2296%22%20y%3D%22154%22%20fill%3D%22%23111%22%20font-size%3D%2264%22%20font-family%3D%22Arial%2C%20Helvetica%2C%20sans-serif%22%20font-weight%3D%22700%22%3ELong-form%20reader%3C%2Ftext%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%2296%22%20y%3D%22214%22%20fill%3D%22%23777%22%20font-size%3D%2228%22%20font-family%3D%22Arial%2C%20Helvetica%2C%20sans-serif%22%3EPublication%20thumbnail%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fsvg%3E%0A%20%20",
+        "pdfUrl": "https://example.com/social-readers.pdf",
+        "article": [
+          {
+            "type": "text",
+            "text": "The interesting pattern is not just the index. It is the transition from a compact publication row into a clean article page that still feels native to the same system."
+          },
+          {
+            "type": "link",
+            "label": "Companion prototype",
+            "url": "https://example.com/viewer",
+            "note": "Replace with a prototype, Figma, paper, or demo URL."
+          }
+        ]
+      },
+      {
+        "id": "thread-media-logic",
+        "slug": "media-logic",
+        "type": "Working paper",
+        "title": "What mixed-media logic should exist inside one post schema",
+        "authors": [
+          "Your Name"
+        ],
+        "venue": "Working Papers in Web Writing",
+        "volume": "3",
+        "year": "2025",
+        "pages": "44-61",
+        "summary": "A schema study for notes, media, references, quotes, and embedded context, all inside a single content model.",
+        "abstract": "This working paper proposes a content schema that can hold text, references, media, and auxiliary materials inside one publication system. Rather than scattering content across incompatible templates, the model keeps the publication surface coherent while still allowing rich supplementary information. The paper is especially relevant for researcher websites that need both clarity and flexibility.",
+        "updatedAt": "2026-04-04T11:10:00",
+        "tags": [
+          "schema",
+          "content",
+          "media"
+        ],
+        "cover": "data:image/svg+xml;charset=UTF-8,%0A%20%20%20%20%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221600%22%20height%3D%22900%22%20viewBox%3D%220%200%201600%20900%22%20fill%3D%22none%22%3E%0A%20%20%20%20%20%20%3Crect%20width%3D%221600%22%20height%3D%22900%22%20fill%3D%22%23f8f8f8%22%2F%3E%0A%20%20%20%20%20%20%3Crect%20x%3D%2256%22%20y%3D%2256%22%20width%3D%221488%22%20height%3D%22788%22%20rx%3D%2232%22%20fill%3D%22%23fcfcfc%22%20stroke%3D%22%23d2d8db%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M56%20230H1544%22%20stroke%3D%22%23d2d8db%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M56%20450H1544%22%20stroke%3D%22%23d2d8db%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M56%20670H1544%22%20stroke%3D%22%23d2d8db%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M400%2056V844%22%20stroke%3D%22%23d2d8db%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M800%2056V844%22%20stroke%3D%22%23d2d8db%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M1200%2056V844%22%20stroke%3D%22%23d2d8db%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%226%2010%22%2F%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%2296%22%20y%3D%22154%22%20fill%3D%22%23111%22%20font-size%3D%2264%22%20font-family%3D%22Arial%2C%20Helvetica%2C%20sans-serif%22%20font-weight%3D%22700%22%3EMixed-media%20schema%3C%2Ftext%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%2296%22%20y%3D%22214%22%20fill%3D%22%23777%22%20font-size%3D%2228%22%20font-family%3D%22Arial%2C%20Helvetica%2C%20sans-serif%22%3EPublication%20thumbnail%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fsvg%3E%0A%20%20",
+        "pdfUrl": "https://example.com/media-logic.pdf",
+        "posterUrl": "https://example.com/media-logic-poster",
+        "article": [
+          {
+            "type": "text",
+            "text": "A practical site model does not need many templates if the block system is strong enough. Different content types can still share one structured, academic presentation."
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "intro": "Selected projects, demos, and project notes.",
+    "bannerImage": "",
+    "threads": [
+      {
+        "id": "project-current-work",
+        "slug": "projects",
+        "type": "Project",
+        "title": "Projects",
+        "authors": [
+          "Your Name"
+        ],
+        "venue": "",
+        "volume": "",
+        "year": "2026",
+        "pages": "",
+        "doi": "",
+        "summary": "Selected projects, demos, and project notes.",
+        "abstract": "Selected projects, demos, and project notes.",
+        "updatedAt": "2026-04-25T00:00:00.000Z",
+        "tags": [],
+        "cover": "",
+        "pdfUrl": "",
+        "dataUrl": "",
+        "posterUrl": "",
+        "article": [
+          {
+            "type": "text",
+            "text": "Use this page for ongoing work, product notes, case studies, demos, or repositories."
+          }
+        ],
+        "extraLinks": []
+      }
+    ]
+  }
+}
